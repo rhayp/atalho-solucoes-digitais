@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://atalho-solucoes-digitais.netlify.app/sitemap.xml
